@@ -486,3 +486,13 @@
 
 ### What works / doesn't (so far)
 - Reel days ≈ 2–3× account reach of carousel days, consistently. Problem+number hook (#9, #14) holds 42–49%. Watch Sat/Mon: does the #15 follow line produce any follow; does #16 (Reel #9 re-cut) get a test push.
+
+## 2026-11-28 (Sat, ~18:00, Daily Growth Check)
+- Sat 28 single post „Kuba i Zosia: oboje 4,3★” PUBLISHED 10:00 (https://www.instagram.com/p/DgR44yvDUK5/). Not in Metricool analytics yet (lag).
+- **Reel #15 „11 z 22 kliknęło Google” day 1: 20 views / 19 reach / 1 like, 26.3% past 3 s, avg 2.7 s (9.4 s Reel)** — weak; stat-card opening (number on a stats card, not a complaint moment) holds like #10–#13. End-card follow line: 0 follows (most viewers never reach the end card at 2.7 s avg).
+- Reel #14 day 3: 61 / 40, 42.5% — flat since day 2 (stalled). Karta carousel 13/2/1, Odprawa 11/4/1 flat. Account Fri 27 (Reel day): 26 views / 19 reach. Followers 7 (0 gained/lost). Stories 0 in Metricool. 0 saves/shares anywhere.
+- Queue: Mon 30 Reel #16 · Tue 1 pochwała (SCHEDULED, 10:00 = best hour; scores unchanged). Sun 29 left empty (weakest slot 2582; moving #16 there would waste Monday 5528 on nothing). Queue ended Tue 1 (within 3 days) → **built Reel #17 „1 skarga na Kubę. I co?”** (8.7 s, raw/reel17, complaint card on screen in second 1 = Reel #9/#14 pattern) as Metricool DRAFT for Wed 2 10:00, sent to Toko under the 24 h rule. Content Studio Mon 30 should build Reel #18 (Fri 4) + Thu 3, not #17.
+- Story image: stories/2026-12-week49/tapmi-story-reel17.png (sent with the draft).
+
+### What works / doesn't (so far)
+- Clear split now: complaint/problem on screen in second 1 (#9 48.6%, #14 42.5%) vs. stat card / question / guest page openings (#10–#13, #15: 8–26%). Keep every Reel on a concrete complaint moment. Follow line on end card can't work while avg watch < Reel length — put follow reason into the caption/first comment instead, or test the line in the band at ~2 s.

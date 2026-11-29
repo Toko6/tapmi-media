@@ -496,3 +496,13 @@
 
 ### What works / doesn't (so far)
 - Clear split now: complaint/problem on screen in second 1 (#9 48.6%, #14 42.5%) vs. stat card / question / guest page openings (#10–#13, #15: 8–26%). Keep every Reel on a concrete complaint moment. Follow line on end card can't work while avg watch < Reel length — put follow reason into the caption/first comment instead, or test the line in the band at ~2 s.
+
+## 2026-11-29 (Sun, ~18:00, Daily Growth Check)
+- Sun 29: no post (weakest slot 2582, left empty on purpose).
+- Kelner2 single post (Sat 28) day 1: 7 views / 4 reach / 1 interaction — follower-only like all statics/carousels. Account Sat 28: 13 views / 7 reach (vs 26/19 on Reel day Fri 27).
+- Reel #15 day 2: 24 views / 22 reach (+4/+3), 27.3% past 3 s, avg 2.9 s — slow trickle, no test push. Reel #14 flat at 61/40 (day 4). Followers 7 (0 gained/lost). Stories 0 in Metricool. 0 saves/shares/follows anywhere.
+- Queue: Mon 30 Reel #16 · Tue 1 pochwała (SCHEDULED 10:00) · Wed 2 Reel #17 — DRAFT sent to Toko Sat 28 17:58, no objection → SCHEDULED Wed 2 10:00 at 17:58 (new id 446595437). Best-time scores unchanged (10:00 best every day). Queue ends Wed 2; Content Studio Mon 30 fills Thu 3 + Fri 4 (Reel #18). Not stalled enough to pull posts earlier (Sun slot is weak; Mon already has #16). Story images exist for all three.
+- Changed: Reel #17 draft → scheduled. No message to Toko (Stories for Mon 30–Wed 2 already sent).
+
+### What works / doesn't (so far)
+- Unchanged: complaint on screen in second 1 = 42–49% hold; everything else 8–27%. Statics/carousels reach only followers (2–6). Mon 30 #16 (Reel #9 re-cut) is the key test for whether Instagram pushes the pattern again.

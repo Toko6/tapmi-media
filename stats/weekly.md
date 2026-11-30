@@ -189,3 +189,35 @@ What to change (week 23 Nov – 1 Dec):
 ### Paid ads — update #3 (23 Nov)
 - Swap creative A to Reel #9 („Gość dał 2★. Co dalej?”, 48.9% past 3 s, 137 non-follower reach, 5.6 s avg) — best organic Reel since #1. Ad copy: „Gość dał 2★. Co dalej? W panelu TapMi widzisz niską ocenę od razu, dopisujesz notatkę i jednym tapnięciem oznaczasz „Załatwione”. Prowadzisz lokal we Wrocławiu? Napisz „DEMO”, pokażemy panel na przykładowych danych.” CTA: Wyślij wiadomość. B stays Reel #8 (PL/UK/EN). Split 20 zł/day: A 14 zł + B 6 zł × 7 days ≈ 140 zł.
 - Targeting, objective (Engagement → Messages), stop rule unchanged. Still blocked on Facebook Page + payment method. Toko decides and launches; nothing spent.
+
+## Week 23–29 Nov 2026 (Content Studio, Mon 30 Nov)
+
+Numbers (Metricool, lifetime as of 30 Nov ~08:50):
+| Post | Type | Views | Reach | Likes | Com. | Saves | Shares | 3-s rate | Avg watch |
+|---|---|---|---|---|---|---|---|---|---|
+| Reel #11 „Nie masz czasu czytać?” (Mon 23) | Reel | 45 | 36 | 2 | 0 | 0 | 0 | 16.7% | 3.9 s / 9.8 |
+| „Odprawa w 10 minut” (Tue 24) | Carousel | 11 | 4 | 1 | 0 | 0 | 0 | – | – |
+| Reel #14 „22 oceny. Które czytać?” (Wed 25) | Reel | 61 | 40 | 0 | 0 | 0 | 0 | 42.5% | 4.2 s / 5.6 |
+| „Karta na stoliku” (Thu 26) | Carousel | 15 | 3 | 1 | 0 | 0 | 0 | – | – |
+| Reel #15 „11 z 22 kliknęło Google” (Fri 27) | Reel | 24 | 22 | 1 | 0 | 0 | 0 | 27.3% | 2.9 s / 9.4 |
+| „Kuba i Zosia: oboje 4,3★” (Sat 28) | Single | 7 | 4 | 1 | 0 | 0 | 0 | – | – |
+- 6 feed posts (Mon–Sat 10:00, Sun skipped). Account reach/day: 35, 5, 33, 10, 19, 7, 0 (Sun). Followers 7 → 7 (0 gained, 0 lost). Stories 0. Accounts engaged ≤2/day.
+- Goals: posts/week 6 ✅ · Reels 35%+ past 3 s: 1 of 3 (#14) · saves+shares 0 ❌ · owner conversations 0 ❌ · demo requests 0 ❌.
+
+What worked:
+- Reel #14 (complaint filter, number in the hook, 5.6 s short) held 42.5% — confirms #9 pattern: concrete complaint/number on screen in second 1 + short Reel.
+- Reel days give 2–5× the account reach of carousel/single days.
+
+What didn't:
+- No Reel got an Instagram test push this week (max 40 reach vs #9 138). Stat-card opening (#15) and generic question (#11) held 17–27%.
+- End-card follow line (#15): 0 follows; viewers leave at ~3 s, before the end card.
+- Carousels/single posts: 3–4 reach (followers only), 0 saves despite „Zapisz 🔖”. Stories still not posted (0).
+
+What to change (week 30 Nov – 6 Dec):
+1. Queue: Mon 30 Reel #16 · Tue 1 pochwała · Wed 2 Reel #17 · Thu 3 grudzień carousel (seasonal save bait) · Fri 4 Reel #18 „3× zimna zupa?” (8.7 s, results on screen at 0.5 s) · Sat 5 single „3 osoby z obsługi. Ta sama skarga.” · Sun skip.
+2. Follow reason moved into the caption (#18: „Obserwuj @tapmi.app — kolejne triki z panelu…”) instead of relying on the end card.
+3. 3 Reels/week, all complaint-first. Footage requested: reel19 (Mon 7 — 3 open low ratings → Załatwione) and reel20 (Wed 9 — new staff member 9/15). Demo Recorder Tue 1; Daily Growth Check can build #19 once delivered (draft by Wed 2 → live-eligible Thu 3 → Mon 7 fine).
+4. Stories are the cheapest missing lever — keep sending images; Toko posts.
+
+### Paid ads — no new update (30 Nov)
+- Nothing new: no Reel beat #9 this week (#14 42.5% but 40 reach). Update #3 (23 Nov, A = Reel #9, B = Reel #8, 20 zł/day × 7) stands. Still blocked on Facebook Page + payment method. Nothing spent.

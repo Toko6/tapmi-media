@@ -506,3 +506,12 @@
 
 ### What works / doesn't (so far)
 - Unchanged: complaint on screen in second 1 = 42–49% hold; everything else 8–27%. Statics/carousels reach only followers (2–6). Mon 30 #16 (Reel #9 re-cut) is the key test for whether Instagram pushes the pattern again.
+
+## 2026-11-30 (Mon, ~17:55, Daily Growth Check)
+- Mon 30 Reel #16 „Gość dał 2★. Wiesz?” PUBLISHED 10:00 (https://www.instagram.com/reel/DgXDRZDB4NF/). Not in Metricool Reels analytics yet (lag) — judge Tue.
+- Sun 29 (empty day): account 1 view / 1 reach — confirms empty days drop to ~0. Kelner2 post day 2: 8 / 5 / 1. Reel #15 flat 24/22 (27.3%), #14 flat 61/40. Followers 7 (0 gained/lost). Stories 0 in Metricool. 0 saves/shares/follows.
+- Queue: Tue 1 pochwała · Wed 2 Reel #17 SCHEDULED 10:00; Thu 3 grudzień · Fri 4 Reel #18 · Sat 5 zupa = DRAFTS sent to Toko Mon 30 08:53 → not yet 24 h; switch on Tue 1 run (eligible 08:53). Best-time scores unchanged, 10:00 best every day. Queue to Sat 5 (>3 days) → no new drafts. Story images for all exist (sent). Sun 6 empty; Mon 7 needs Reel #19 (raw/reel19 requested, Demo Recorder Tue 1).
+- Changed: nothing. No message to Toko.
+
+### What works / doesn't (so far)
+- Unchanged. Key test this week: #16/#17/#18 all complaint-first — does any get a test push like #9? #18 carries the follow reason in the caption.

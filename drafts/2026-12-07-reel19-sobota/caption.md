@@ -1,6 +1,6 @@
 # DRAFT — Mon 7 Dec 2026 10:00 — Reel #19 „3 niskie oceny w sobotę”
 
-Status: Metricool DRAFT, 24 h no-objection rule — sent to Toko Tue 1 Dec ~18:10. Made by Daily Growth Check Tue 1 Dec.
+Status: Metricool DRAFT, 24 h no-objection rule — Metricool DRAFT id 449735692, uuid 5344550097168190762 — sent to Toko Tue 1 Dec 17:57. Made by Daily Growth Check Tue 1 Dec.
 Visual: 9.5 s full-width from raw/reel19 (delivered 1 Dec, demo data): a-three-open 0–3.0 („3 oceny czekają…” → „Wymaga reakcji 3”, crop y0) → b-resolve 0–5.0 (Załatwione ×3 → „Wszystko załatwione!”, crop y0) → 1.5 s end card „Niska ocena? / Załatw tego samego dnia.” + follow line + tapmi.pl.
 Bands: „3 niskie oceny w sobotę / Wszystkie czekają na Twoją reakcję” → „Reagujesz po kolei / Tap „Załatwione” → licznik spada” → (from 3.75 s of b) „0 czeka. Gotowe. / Każda niska ocena ma już reakcję”.
 Cover: frame at 2.5 s. Story: stories/2026-12-week49/tapmi-story-reel19.png. Toko adds music in-app.

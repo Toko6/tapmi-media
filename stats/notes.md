@@ -515,3 +515,11 @@
 
 ### What works / doesn't (so far)
 - Unchanged. Key test this week: #16/#17/#18 all complaint-first — does any get a test push like #9? #18 carries the follow reason in the caption.
+
+## 2026-12-01 (Tue, ~17:55, Daily Growth Check)
+- Tue 1 pochwała carousel PUBLISHED 10:00 (https://www.instagram.com/p/DgZnSbgClvE/). Not in analytics yet (lag).
+- **Reel #16 „Gość dał 2★. Wiesz?” day 1: 37 views / 34 reach / 1 like, 30.3% past 3 s, avg 3.0 s (7.7 s Reel)** — no test push; complaint-first but hold below #9 (48.6%) / #14 (42.5%). Possible cause: opens on the refresh + notice line, the 2★ card only appears after ~1 s; #9 showed the 2★ card itself in second 1. Lesson: the complaint text must be readable in frame 1, not after a UI action.
+- Account Mon 30 (Reel day): 37 views / 34 reach (vs Sun 29 empty: 1/1). Followers 7 (0 change). Stories 0 in Metricool. 0 saves/shares/follows anywhere. Other posts flat.
+- Queue: Wed 2 Reel #17 SCHEDULED; Thu 3 grudzień / Fri 4 Reel #18 / Sat 5 zupa DRAFTS → 24 h passed since sent 30 Nov 08:53, no objection → **SCHEDULED at 17:53** (new ids 449731112 / 449731133 / 449731149). Best-time scores unchanged, 10:00 best every day.
+- raw/reel19 delivered today → **built Reel #19 „3 niskie oceny w sobotę”** (9.5 s; three complaint cards readable from frame 1, then Załatwione ×3 → „Wszystko załatwione!”). Metricool DRAFT Mon 7 10:00 (id 449735692, uuid 5344550097168190762), sent to Toko Tue 1 ~18:00 with Story image (stories/2026-12-week49/tapmi-story-reel19.png). Switch on Wed 2 run if no objection. Sun 6 left empty (weakest slot).
+- Changed: 3 drafts → scheduled; Reel #19 drafted + sent.

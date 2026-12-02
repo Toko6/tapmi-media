@@ -523,3 +523,13 @@
 - Queue: Wed 2 Reel #17 SCHEDULED; Thu 3 grudzień / Fri 4 Reel #18 / Sat 5 zupa DRAFTS → 24 h passed since sent 30 Nov 08:53, no objection → **SCHEDULED at 17:53** (new ids 449731112 / 449731133 / 449731149). Best-time scores unchanged, 10:00 best every day.
 - raw/reel19 delivered today → **built Reel #19 „3 niskie oceny w sobotę”** (9.5 s; three complaint cards readable from frame 1, then Załatwione ×3 → „Wszystko załatwione!”). Metricool DRAFT Mon 7 10:00 (id 449735692, uuid 5344550097168190762), sent to Toko Tue 1 ~18:00 with Story image (stories/2026-12-week49/tapmi-story-reel19.png). Switch on Wed 2 run if no objection. Sun 6 left empty (weakest slot).
 - Changed: 3 drafts → scheduled; Reel #19 drafted + sent.
+
+## 2026-12-02 (Wed, ~17:55, Daily Growth Check)
+- Wed 2 Reel #17 „1 skarga na Kubę. I co?” PUBLISHED 10:00 (https://www.instagram.com/reel/DgcL8ynT1XW/). Not in Reels analytics yet (lag) — judge Thu.
+- Pochwała carousel (Tue 1) day 1: 4 views / 3 reach / 1 like — follower-only, weakest carousel so far. Account Tue 1 (carousel day): 5 views / 4 reach vs Mon 30 Reel day 37/34 → carousel days ≈ empty days now.
+- Reel #16 day 2: 38 / 35, 29.4%, avg 2.9 s — flat after day 1, no test push. #15, #14 flat. Followers 7 (0 change). Stories 0 in Metricool. 0 saves/shares/follows anywhere.
+- Queue: Thu 3 grudzień · Fri 4 Reel #18 · Sat 5 zupa SCHEDULED 10:00. Reel #19 (Mon 7) DRAFT sent Tue 1 17:57 → 24 h passed at 17:57 with no objection → SCHEDULED Mon 7 10:00 at 17:58 (new id 451302788). Best-time scores unchanged (10:00 best every day; Sun 2582 weakest). Not moving anything: no gaps before Sun 6, and Sun is the weakest slot. Queue reaches Mon 7 (>3 days) → no new drafts; Content Studio Mon 7 fills Tue 8–Sat 12 (Reel #20 Wed 9).
+- Changed: Reel #19 draft → scheduled. No message to Toko (Stories for Thu 3–Mon 7 already sent).
+
+### What works / doesn't (so far)
+- Carousels now reach ~3–5 (followers only) and add almost nothing to account reach; Reels bring 22–40 non-follower reach each. Suggest Content Studio favours Reels (4 of 6 slots) next week; keep carousels only as save/share bait with a strong tips angle.

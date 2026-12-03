@@ -533,3 +533,13 @@
 
 ### What works / doesn't (so far)
 - Carousels now reach ~3–5 (followers only) and add almost nothing to account reach; Reels bring 22–40 non-follower reach each. Suggest Content Studio favours Reels (4 of 6 slots) next week; keep carousels only as save/share bait with a strong tips angle.
+
+## 2026-12-03 (Thu, ~17:55, Daily Growth Check)
+- Thu 3 grudzień carousel PUBLISHED 10:00 (https://www.instagram.com/p/DgexOqVCKUY/). Not in analytics yet (lag).
+- **Reel #17 „1 skarga na Kubę. I co?” day 1: 27 views / 23 reach / 0 interactions, 22.7% past 3 s, avg 3.3 s (8.7 s Reel)** — no test push, weaker than #16 (30%). Opens on a single complaint card, but the angle is "defend the waiter / look at the numbers" — less of a burning owner problem than #9 („Gość dał 2★. Co dalej?”) or #14 (22 ratings → which to read). Hypothesis: hook must be an owner's immediate problem + an action, not a reflective message.
+- Account Wed 2 (Reel day): 29 views / 24 reach. Pochwała carousel day 2: 6 / 3. Others flat. Followers 7 (0 gained/lost). Stories 0 in Metricool. 0 saves/shares/follows anywhere.
+- Queue: Fri 4 Reel #18 · Sat 5 zupa post · Mon 7 Reel #19 — all SCHEDULED 10:00, no drafts pending. Best-time scores unchanged (10:00 best every day; Fri 6734, Sat 3409, Sun 2582 weakest). Nothing moved: no gap before Sun 6 (weakest slot, left empty). Queue reaches Mon 7 (4 days) → no new drafts; Content Studio Mon 7 fills Tue 8–Sat 12. raw/reel20 (Ola 9/15) is delivered → ready for Content Studio.
+- Changed: nothing. No message to Toko (Stories for Fri 4–Mon 7 already sent).
+
+### What works / doesn't (so far)
+- Complaint-first Reels after #14 (#16 30%, #17 23%) have not repeated #9/#14. Both #9 and #14 pair a problem with a concrete owner action and visible result in the clip (2★ → Załatwione; 22 → 2 left). #18 (3× zupa → filter → 3 left) and #19 (3 low → Załatwione ×3 → 0) follow that pattern — the test for this week.

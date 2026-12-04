@@ -543,3 +543,11 @@
 
 ### What works / doesn't (so far)
 - Complaint-first Reels after #14 (#16 30%, #17 23%) have not repeated #9/#14. Both #9 and #14 pair a problem with a concrete owner action and visible result in the clip (2★ → Załatwione; 22 → 2 left). #18 (3× zupa → filter → 3 left) and #19 (3 low → Załatwione ×3 → 0) follow that pattern — the test for this week.
+
+## 2026-12-04 (Fri, ~17:55, Daily Growth Check)
+- Fri 4 Reel #18 „3× zimna zupa?” PUBLISHED 10:00 (https://www.instagram.com/reel/DghVu7rh1It/). Not in Reels analytics yet (lag) — judge Sat.
+- Grudzień carousel (Thu 3) day 1: 5 views / 3 reach / 1 like — follower-only like every carousel. Account Thu 3: 34 views / 3 reach (views mostly repeat views by followers/profile; reach ≈ empty day).
+- Reel #17 day 2: 27 / 23, 22.7%, avg 3.3 s — flat after day 1. #16 39/35 (28.6%), #15 25/22 — flat. Followers 7 (0 change). Stories 0 in Metricool. 0 saves/shares/follows anywhere.
+- Queue: Sat 5 zupa post · Mon 7 Reel #19 SCHEDULED 10:00; nothing from Tue 8 → queue ends within 3 days. Content Studio's Mon 7 drafts (sent ~08:53) only become eligible Tue 8 08:53 and this check runs 17:52 → Tue 8 would sit empty. So **built Reel #20 „Nowa kelnerka. Pierwsze 2★.”** now from raw/reel20 (8.0 s; Ola's 2★ comment readable in frame 1 → team table 9/15 → tap Ola → 4,3 / 9 ocen; end card „Nowa osoba w zespole? Daj jej 15 ocen.”). Metricool DRAFT Tue 8 10:00 (id 454424373, uuid 2647354552940580089), sent to Toko Fri 4 ~17:57 with Story (stories/2026-12-week50/tapmi-story-reel20.png). Switch on Sat 5 run if no objection. Hook = problem in frame 1 (2★ card) + owner action (tap name) + visible result (9/15, 4,3).
+- Best-time scores unchanged (10:00 best every day; Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Sun 6 left empty (weakest). Nothing moved.
+- Changed: Reel #20 drafted for Tue 8 + sent to Toko (Content Studio no longer needs to build it; fill Wed 9–Sat 12).

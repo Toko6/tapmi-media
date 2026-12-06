@@ -560,3 +560,14 @@
 - Queue: Mon 7 Reel #19 SCHEDULED; Reel #20 (Tue 8) DRAFT sent Fri 4 17:57 → 24 h passed, no objection → SCHEDULED Tue 8 10:00 at 17:57 (new id 455580448). Best hour 10:00 unchanged. Sun 6 left empty (weakest slot; not pulling #19 earlier — page isn't stalled, #18 is mid-push). Queue ends Tue 8, but Content Studio Mon 7 drafts become eligible Tue 08:53 and are switched Tue 17:52 for Wed 9 → no extra drafts today (avoid duplicate work).
 - For Content Studio Mon 7: build Wed 9–Sat 12 as Reels on the #18 pattern (problem in frame 1 → one tap → number result → insight line). Carousels stay at 3–5 reach.
 - Changed: Reel #20 draft → scheduled. No message to Toko (Stories for Mon 7/Tue 8 already sent).
+
+## 2026-12-06 (Sun, ~17:55, Daily Growth Check)
+- Reel #18 „3× zimna zupa?” day 2: still 170 views / 128 reach, 48.4%, avg 5.9 s — the test push stopped after day 1 (same shape as #9: one-day push, then flat). 1 like, 0 saves/shares/comments/follows.
+- Zupa single post (Sat 5) day 1: 5 views / 3 reach / 0 interactions — follower-only like all photo posts. Account Sat 5: 5 views / 3 reach. Grudzień 12/4, pochwała 7/3, #17 27/23, #16 39/35 — all flat. Followers 7 (0 gained/lost). Stories 0 in Metricool.
+- Queue: Mon 7 Reel #19 · Tue 8 Reel #20 SCHEDULED 10:00, no drafts pending. Best-time scores unchanged (10:00 best every day; Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582).
+- Considered pulling Reel #19 into tonight (page flat since Sat): rejected — Sun evening scores ~2200 vs Mon 10:00 5528, it would leave Mon empty, and Toko's music/Story timing for #19/#20 is set to Mon/Tue 10:00. Sun 6 stays empty.
+- Queue ends Tue 8 (within 3 days), but Content Studio Mon 7 08:45 drafts become eligible Tue 08:53 and get switched Tue 17:52 for Wed 9 → no extra drafts today (same reasoning as Sat 5). If Content Studio's drafts are missing on the Tue run, build a fallback for Wed 9 then.
+- Changed: nothing. No message to Toko (Stories for Mon 7 / Tue 8 already sent).
+
+### What works / doesn't (so far)
+- Pushed Reels (#9, #18) get one day of non-follower testing (~130 reach) then stop; 0 follows from ~266 non-follower reach combined. Reach without follows → the profile/grid isn't converting, or the Reel doesn't give a reason to follow. Idea for Content Studio: a pinned "Co znajdziesz na tym profilu" post / series naming ("Panel w 8 sekund #1, #2…") so a Reel viewer sees a series worth following.

@@ -1,6 +1,6 @@
 # DRAFT — Sat 12 Dec 2026 10:00 — single post „Panel w 8 sekund” (series intro)
 
-Status: DRAFT (Metricool) — made by Content Studio Mon 7 Dec 2026; sent to Toko Mon 7 Dec. Goes live unless he says no within 24 h.
+Status: DRAFT (Metricool) — made by Content Studio Mon 7 Dec 2026; Metricool id 457327318, uuid -2295687303750333104; **sent to Toko Mon 7 Dec 08:52** (visuals + caption + Story). Goes live unless he says no within 24 h.
 Visual: seria-post.png 1080x1350 — series name + 5 episodes (#18 zupa, #19 sobota, #20 Ola, #21 czekaliśmy, #22 48 ocen). Purpose: give Reel viewers a reason to follow (0 follows from ~266 non-follower reach on #9/#18). Ask Toko to PIN it on the grid. Story: stories/2026-12-week50/tapmi-story-seria.png.
 Toko adds music in-app (Reels).
 

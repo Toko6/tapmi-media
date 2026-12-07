@@ -1,6 +1,6 @@
 # DRAFT — Thu 10 Dec 2026 10:00 — carousel „5 skarg, które lubią wracać”
 
-Status: DRAFT (Metricool) — made by Content Studio Mon 7 Dec 2026; sent to Toko Mon 7 Dec. Goes live unless he says no within 24 h.
+Status: DRAFT (Metricool) — made by Content Studio Mon 7 Dec 2026; Metricool id 457327281, uuid -6452192371307232446; **sent to Toko Mon 7 Dec 08:52** (visuals + caption + Story). Goes live unless he says no within 24 h.
 Visual: 7 slides 1080x1350 (cover · 5 complaints as example comment cards + one concrete fix each · W TapMi: comment search, ignores case + Polish accents, shows stars/date/staff). Tips/save angle. Story: stories/2026-12-week50/tapmi-story-5skarg.png.
 Toko adds music in-app (Reels).
 

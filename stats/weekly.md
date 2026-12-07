@@ -221,3 +221,31 @@ What to change (week 30 Nov – 6 Dec):
 
 ### Paid ads — no new update (30 Nov)
 - Nothing new: no Reel beat #9 this week (#14 42.5% but 40 reach). Update #3 (23 Nov, A = Reel #9, B = Reel #8, 20 zł/day × 7) stands. Still blocked on Facebook Page + payment method. Nothing spent.
+
+## Week 30 Nov–6 Dec 2026 (written Mon 7 Dec, Content Studio)
+
+Numbers (Metricool, as of 7 Dec ~09:00; lifetime per post):
+| Post | Type | Views | Reach | Likes | Com. | Saves | Shares | 3-s rate | Avg watch |
+|---|---|---|---|---|---|---|---|---|---|
+| Reel #16 alert (30 Nov) | Reel | 39 | 35 | 1 | 0 | 0 | 0 | 28.6% | 2.9 s / 7.7 |
+| Pochwała carousel (1 Dec) | Carousel | 7 | 3 | 1 | 0 | 0 | 0 | – | – |
+| Reel #17 skarga (2 Dec) | Reel | 27 | 23 | 0 | 0 | 0 | 0 | 22.7% | 3.3 s / 8.7 |
+| Grudzień carousel (3 Dec) | Carousel | 12 | 4 | 1 | 0 | 0 | 0 | – | – |
+| **Reel #18 zupa (4 Dec)** | Reel | **170** | **128** | 1 | 0 | 0 | 0 | **48.4%** | **5.9 s / 8.7** |
+| Zupa single (5 Dec) | Post | 5 | 3 | 0 | 0 | 0 | 0 | – | – |
+- Account reach by day: 30 Nov 34 · 1 Dec 4 · 2 Dec 24 · 3 Dec 3 · 4 Dec 129 · 5 Dec 3 · 6 Dec ~0. Followers 7 → 7 (0 gained/lost). Stories: 0 in Metricool. Follows from posts: 0.
+- Goals: posts/week 6 ✅ · Reels 35%+ past 3 s: 1 of 3 (#18) · saves+shares 0 ❌ · owner conversations 0 · demo requests 0.
+
+What worked:
+- Reel #18 repeated the #9 pattern exactly (problem readable at 0.5 s → one tap → number result → insight): 48.4%, best avg watch ever (5.9 s), the only post with non-follower reach this week. 3 of 3 Reels built on that pattern (#9, #14, #18) beat 40%; none of the others did.
+
+What didn't:
+- Push lasts one day (~130 reach) then stops, and converts to 0 follows / 0 saves. Carousels and photo posts stay at 3–4 reach (followers only).
+- #16/#17 (problem without a clear action + result) stayed at 23–29%.
+
+What to change (week 7–13 Dec):
+1. Every Reel strictly on the #18 pattern; Wed 9 Reel #21 („czekaliśmy” search) and Fri 11 Reel #22 (48 → tap 2★ → 2) built from unused delivered clips (raw/reel6/b, raw/reel11/c).
+2. Give viewers a reason to follow: name the Reels as a series „Panel w 8 sekund” (band label, end card, caption) + Sat 12 series-intro post for Toko to pin on the grid.
+3. One save-bait carousel only (Thu 10 „5 skarg, które lubią wracać”), explicit „Zapisz / wyślij” CTA — test whether saves move at all.
+4. Footage requested for Reel #23 (fresh 1★ → note → Załatwione) and #24 (search „zosi” → 5 praises) for 14–16 Dec.
+5. Paid: Reel #18 replaces #9 as creative A in the proposal (same hold, better avg watch); still blocked on FB Page + payment method.

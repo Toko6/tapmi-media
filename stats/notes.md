@@ -571,3 +571,9 @@
 
 ### What works / doesn't (so far)
 - Pushed Reels (#9, #18) get one day of non-follower testing (~130 reach) then stop; 0 follows from ~266 non-follower reach combined. Reach without follows → the profile/grid isn't converting, or the Reel doesn't give a reason to follow. Idea for Content Studio: a pinned "Co znajdziesz na tym profilu" post / series naming ("Panel w 8 sekund #1, #2…") so a Reel viewer sees a series worth following.
+
+## 2026-12-07 (Mon, ~17:55, Daily Growth Check)
+- Mon 7 Reel #19 „3 niskie oceny w sobotę” PUBLISHED 10:00 (https://www.instagram.com/reel/DgpEhRFAruY/). Analytics lag: 5 views / 0 reach so far — judge Tue.
+- Sun 6 (empty day): account 0 views / 0 reach. Reel #18 flat at 170/128 (48.4%, 5.9 s). Zupa post 5/3, grudzień 12/4, pochwała 7/3, #17 27/23, #16 39/35 — all flat. Followers 7 (0 gained/lost). Stories 0. 0 saves/shares/follows.
+- Queue: Tue 8 Reel #20 SCHEDULED; Wed 9 #21 · Thu 10 „5 skarg” · Fri 11 #22 · Sat 12 seria post = Content Studio DRAFTS sent to Toko Mon 7 08:52 → switch on Tue 8 17:52 run if no objection (24 h not yet passed today). Stories for all of them already sent by Content Studio. Best-time unchanged (10:00 best every day).
+- Changed: nothing. No message to Toko.

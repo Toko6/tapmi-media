@@ -8,7 +8,7 @@ Cover: frame 0.5 s. Story: stories/2026-12-week51/tapmi-story-reel23.png. Toko a
 ## Caption
 1★ sprzed 5 minut: „Pizza przyszła zimna i twarda.” Gość jeszcze siedzi przy stoliku. Co robisz? 🍕
 
-W TapMi niska ocena od razu ląduje w „Wymaga reakcji”. Dopisujesz notatkę, co zrobiliście („Nowa pizza, przeprosiny przy stoliku.”), tapiesz „Załatwione” i licznik spada do zera. Reagujesz, zanim gość wyjdzie z lokalu, a nie wieczorem przy opinii w Google.
+W TapMi niska ocena od razu ląduje w „Wymaga reakcji”. Dopisujesz notatkę, co zrobiliście („Nowa pizza, przeprosiny przy stoliku.”), tapiesz „Załatwione” i licznik spada do zera. Reagujesz, zanim gość wyjdzie z lokalu, a nie następnego dnia.
 
 Na nagraniu demo z przykładowymi danymi.
 

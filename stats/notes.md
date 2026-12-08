@@ -577,3 +577,11 @@
 - Sun 6 (empty day): account 0 views / 0 reach. Reel #18 flat at 170/128 (48.4%, 5.9 s). Zupa post 5/3, grudzień 12/4, pochwała 7/3, #17 27/23, #16 39/35 — all flat. Followers 7 (0 gained/lost). Stories 0. 0 saves/shares/follows.
 - Queue: Tue 8 Reel #20 SCHEDULED; Wed 9 #21 · Thu 10 „5 skarg” · Fri 11 #22 · Sat 12 seria post = Content Studio DRAFTS sent to Toko Mon 7 08:52 → switch on Tue 8 17:52 run if no objection (24 h not yet passed today). Stories for all of them already sent by Content Studio. Best-time unchanged (10:00 best every day).
 - Changed: nothing. No message to Toko.
+
+## 2026-12-08 (Tue, ~17:55, Daily Growth Check)
+- Tue 8 Reel #20 „Nowa kelnerka. Pierwsze 2★.” PUBLISHED 10:00 (https://www.instagram.com/reel/Dgro9NlhZGo/). Analytics lag: 2 views / 1 reach — judge Wed.
+- **Reel #19 „3 niskie oceny w sobotę” day 1: 24 views / 21 reach, 9.5% past 3 s, avg 2.2 s — weakest hold since #13, no push.** It opened on three stacked cards + a counter (a list, no single readable complaint), so the problem wasn't one concrete sentence in frame 1 like #9 („2★”), #14, #18 („zup” highlighted). Lesson: frame 1 = ONE complaint sentence large enough to read, not a list of three.
+- Account Mon 7: 24 views / 21 reach. Others flat (#18 170/128, zupa 5/3, grudzień 12/4, #17 27/23, pochwała 7/3). Followers 7 (0 gained/lost). Stories 0. 0 saves/shares/follows.
+- Queue: Content Studio's 4 drafts (sent Mon 7 08:52, no objection recorded) → SCHEDULED 10:00 at ~17:53: Wed 9 Reel #21 (id 459605649) · Thu 10 „5 skarg” (459605663) · Fri 11 Reel #22 (459605669) · Sat 12 seria post (459605690). Best-time unchanged (10:00 best every day). Nothing moved.
+- raw/reel23 + reel24 delivered today. Built **Reel #23 „1★ sprzed 5 minut.”** (8.4 s; single 1★ comment „Pizza przyszła zimna i twarda.” readable in frame 1 → note → „Załatwione” → 0 czeka → card with the note) as Metricool DRAFT Mon 14 10:00 and sent to Toko with Story (stories/2026-12-week51/) — otherwise Mon 14 sits empty until Content Studio's batch clears 24 h on Tue 15. Content Studio Mon 14: don't rebuild #23; build #24 (raw/reel24) + Tue/Thu/Sat.
+- Changed: 4 drafts → scheduled; Reel #23 drafted + sent.

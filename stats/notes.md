@@ -585,3 +585,11 @@
 - Queue: Content Studio's 4 drafts (sent Mon 7 08:52, no objection recorded) → SCHEDULED 10:00 at ~17:53: Wed 9 Reel #21 (id 459605649) · Thu 10 „5 skarg” (459605663) · Fri 11 Reel #22 (459605669) · Sat 12 seria post (459605690). Best-time unchanged (10:00 best every day). Nothing moved.
 - raw/reel23 + reel24 delivered today. Built **Reel #23 „1★ sprzed 5 minut.”** (8.4 s; single 1★ comment „Pizza przyszła zimna i twarda.” readable in frame 1 → note → „Załatwione” → 0 czeka → card with the note) as Metricool DRAFT Mon 14 10:00 and sent to Toko with Story (stories/2026-12-week51/) — otherwise Mon 14 sits empty until Content Studio's batch clears 24 h on Tue 15. Content Studio Mon 14: don't rebuild #23; build #24 (raw/reel24) + Tue/Thu/Sat.
 - Changed: 4 drafts → scheduled; Reel #23 drafted + sent.
+
+## 2026-12-09 (Wed, ~17:55, Daily Growth Check)
+- **Reel #20 „Nowa kelnerka. Pierwsze 2★.” day 1: 121 views / 103 reach / 1 like, 49.5% past 3 s (best rate ever), avg 4.5 s — third test push (#9, #18, #20).** Frame 1 = Ola's single 2★ card with „Długo czekaliśmy na kartę.” readable → confirms the rule: ONE readable complaint in frame 1 + one action + number result („9/15”).
+- Reel #19 settled at 27 / 22, 9.1%. Account Tue 8: 123 views / 103 reach. Followers still 7 (0 gained) — even a 103-reach push brought 0 follows; series post (Sat 12, pinned) is the next test.
+- Wed 9 Reel #21 PUBLISHED 10:00 (https://www.instagram.com/reel/DguNtWiMSdI/); analytics lag — judge Thu.
+- Queue: Thu 10 „5 skarg” · Fri 11 #22 · Sat 12 seria post SCHEDULED 10:00; Reel #23 Mon 14 switched DRAFT → SCHEDULED Wed 9 17:57 (new id 461161242; sent Tue 8 17:57, no objection). Best-time unchanged (10:00 best every day). Nothing moved: the page isn't stalled (daily posts, #20 pushed).
+- Stories: all upcoming posts already have images sent. No message to Toko.
+- Changed: Reel #23 → scheduled.

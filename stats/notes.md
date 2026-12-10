@@ -593,3 +593,11 @@
 - Queue: Thu 10 „5 skarg” · Fri 11 #22 · Sat 12 seria post SCHEDULED 10:00; Reel #23 Mon 14 switched DRAFT → SCHEDULED Wed 9 17:57 (new id 461161242; sent Tue 8 17:57, no objection). Best-time unchanged (10:00 best every day). Nothing moved: the page isn't stalled (daily posts, #20 pushed).
 - Stories: all upcoming posts already have images sent. No message to Toko.
 - Changed: Reel #23 → scheduled.
+
+## 2026-12-10 (Thu, ~17:55, Daily Growth Check)
+- **Reel #21 „„Czekaliśmy 40 minut”?” day 1: 141 views / 107 reach / 1 like, 36.8% past 3 s, avg 4.1 s — fourth test push (#9, #18, #20, #21), second in a row.** Frame 1 = „czekaliśmy” results readable (frozen 3.6 s frame). Rate lower than #20 (49.0%) — the opening shows search results (2 cards) rather than ONE big complaint sentence; still above the 35% goal. Two consecutive pushed Reels = the single-readable-complaint rule is working.
+- #20 settled 125 / 104, 49.0%, avg 4.6 s. Account Wed 9: 140 views / 107 reach. Followers still 7 (0 gained) after ~210 non-follower reach on #20+#21 → follow conversion remains the problem; series post Sat 12 (pinned) is the test.
+- Thu 10 „5 skarg” carousel PUBLISHED 10:00 (https://www.instagram.com/p/DgwywsQkesU/); analytics lag (3 / 1, 0 saves so far) — judge saves Fri/Sat.
+- Stories: Metricool shows 0 Stories this week (Toko's Stories not recorded or not posted).
+- Queue: Fri 11 #22 · Sat 12 seria post · Mon 14 #23 SCHEDULED 10:00; no drafts pending. Queue ends Mon 14 (4 days out, not within 3) and Content Studio Mon 14 drafts clear Tue 15 08:52 → no fallback build today. Best-time unchanged (10:00 best every day; Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582).
+- Changed: nothing. No message to Toko (all upcoming posts already have Story images).

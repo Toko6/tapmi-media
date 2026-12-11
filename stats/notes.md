@@ -601,3 +601,11 @@
 - Stories: Metricool shows 0 Stories this week (Toko's Stories not recorded or not posted).
 - Queue: Fri 11 #22 · Sat 12 seria post · Mon 14 #23 SCHEDULED 10:00; no drafts pending. Queue ends Mon 14 (4 days out, not within 3) and Content Studio Mon 14 drafts clear Tue 15 08:52 → no fallback build today. Best-time unchanged (10:00 best every day; Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582).
 - Changed: nothing. No message to Toko (all upcoming posts already have Story images).
+
+## 2026-12-11 (Fri, ~18:00, Daily Growth Check)
+- Reel #21 settled 143 / 108, 36.1%, avg 4.0 s (push lasted 1 day, as usual). #20 127 / 105, 49.1%. „5 skarg” carousel (Thu 10) day 1: 16 views / 3 reach / 1 interaction, **0 saves/shares** — the explicit save CTA didn't move saves at follower-only reach. Account Thu 10: 23 views / 5 reach (carousel day ≈ empty day again).
+- Fri 11 Reel #22 „48 ocen w tydzień.” PUBLISHED 10:00 (https://www.instagram.com/reel/DgzXjTvok2b/); analytics lag (8 views) — judge Sat.
+- Followers 7 (0 gained/lost). Stories: 0 recorded in Metricool.
+- Queue: Sat 12 seria post · Mon 14 #23 SCHEDULED 10:00; nothing after Mon 14 → queue runs out within 3 days, and Content Studio Mon 14 drafts only clear Tue 15 08:52 → Tue 15 would sit empty. **Built Reel #24 „Imię Zosi: 5 razy.”** (raw/reel24; frame 1 = praise comment readable, search „zosi” → Pasujące: 5 → team row 4,6 / 21 / +0,2; 8.9 s) as Metricool DRAFT Tue 15 10:00 (id 464207054, uuid 8177456964112565021), sent to Toko 18:05 with Story (stories/2026-12-week51/tapmi-story-reel24.png). Test: does a *praise* comment in frame 1 hold like the complaint openings?
+- Best time Tue: 10:00 (4942) best. Nothing moved.
+- Content Studio Mon 14: #23 and #24 already built — don't rebuild; fill Wed 16+.

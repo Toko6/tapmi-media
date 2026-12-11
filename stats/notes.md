@@ -417,7 +417,7 @@
 ### What works / doesn't (so far)
 - Reel #9 confirms: dashboard owner-action opening + problem question = non-follower reach (136) and 48% hold. But 0 follows/likes → add a reason to follow (series hook „Codziennie 1 funkcja / 1 sposób”, end card „Obserwuj, jutro: …”) in the next Reels — suggest to Content Studio. Reel #9 = paid-test lead candidate.
 
-## 2026-11-21 (Sat, ~18:00, Daily Growth Check)
+## 2026-11-21 (Sat, ~17:55, Daily Growth Check)
 - Sat 21 Reel #10 „Średnia spada?” PUBLISHED 10:00 (https://www.instagram.com/reel/Df_3MMCihwX/). Day 0 (~8 h): 5 views / 4 reach, 25% past 3 s, avg 2.6 s (9.2 s Reel) — weak (Saturday, lowest weekday score 3409).
 - Reel #13 day 1: 12 views / 10 reach / 1 like, avg 2.1 s, 3-s rate still 0.0 in Metricool (not computed). Not pushed by Instagram.
 - Reel #9 flat at 179 / 136, 48.5%, avg 5.5 s (no growth day 2 → test ended). Reel #12 flat 7/7. Carousels not re-pulled (flat for days). Followers not re-pulled (posts/stories connectors skipped this run; 7 as of 20 Nov).
@@ -487,7 +487,7 @@
 ### What works / doesn't (so far)
 - Reel days ≈ 2–3× account reach of carousel days, consistently. Problem+number hook (#9, #14) holds 42–49%. Watch Sat/Mon: does the #15 follow line produce any follow; does #16 (Reel #9 re-cut) get a test push.
 
-## 2026-11-28 (Sat, ~18:00, Daily Growth Check)
+## 2026-11-28 (Sat, ~17:55, Daily Growth Check)
 - Sat 28 single post „Kuba i Zosia: oboje 4,3★” PUBLISHED 10:00 (https://www.instagram.com/p/DgR44yvDUK5/). Not in Metricool analytics yet (lag).
 - **Reel #15 „11 z 22 kliknęło Google” day 1: 20 views / 19 reach / 1 like, 26.3% past 3 s, avg 2.7 s (9.4 s Reel)** — weak; stat-card opening (number on a stats card, not a complaint moment) holds like #10–#13. End-card follow line: 0 follows (most viewers never reach the end card at 2.7 s avg).
 - Reel #14 day 3: 61 / 40, 42.5% — flat since day 2 (stalled). Karta carousel 13/2/1, Odprawa 11/4/1 flat. Account Fri 27 (Reel day): 26 views / 19 reach. Followers 7 (0 gained/lost). Stories 0 in Metricool. 0 saves/shares anywhere.
@@ -497,7 +497,7 @@
 ### What works / doesn't (so far)
 - Clear split now: complaint/problem on screen in second 1 (#9 48.6%, #14 42.5%) vs. stat card / question / guest page openings (#10–#13, #15: 8–26%). Keep every Reel on a concrete complaint moment. Follow line on end card can't work while avg watch < Reel length — put follow reason into the caption/first comment instead, or test the line in the band at ~2 s.
 
-## 2026-11-29 (Sun, ~18:00, Daily Growth Check)
+## 2026-11-29 (Sun, ~17:55, Daily Growth Check)
 - Sun 29: no post (weakest slot 2582, left empty on purpose).
 - Kelner2 single post (Sat 28) day 1: 7 views / 4 reach / 1 interaction — follower-only like all statics/carousels. Account Sat 28: 13 views / 7 reach (vs 26/19 on Reel day Fri 27).
 - Reel #15 day 2: 24 views / 22 reach (+4/+3), 27.3% past 3 s, avg 2.9 s — slow trickle, no test push. Reel #14 flat at 61/40 (day 4). Followers 7 (0 gained/lost). Stories 0 in Metricool. 0 saves/shares/follows anywhere.
@@ -602,10 +602,10 @@
 - Queue: Fri 11 #22 · Sat 12 seria post · Mon 14 #23 SCHEDULED 10:00; no drafts pending. Queue ends Mon 14 (4 days out, not within 3) and Content Studio Mon 14 drafts clear Tue 15 08:52 → no fallback build today. Best-time unchanged (10:00 best every day; Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582).
 - Changed: nothing. No message to Toko (all upcoming posts already have Story images).
 
-## 2026-12-11 (Fri, ~18:00, Daily Growth Check)
+## 2026-12-11 (Fri, ~17:55, Daily Growth Check)
 - Reel #21 settled 143 / 108, 36.1%, avg 4.0 s (push lasted 1 day, as usual). #20 127 / 105, 49.1%. „5 skarg” carousel (Thu 10) day 1: 16 views / 3 reach / 1 interaction, **0 saves/shares** — the explicit save CTA didn't move saves at follower-only reach. Account Thu 10: 23 views / 5 reach (carousel day ≈ empty day again).
 - Fri 11 Reel #22 „48 ocen w tydzień.” PUBLISHED 10:00 (https://www.instagram.com/reel/DgzXjTvok2b/); analytics lag (8 views) — judge Sat.
 - Followers 7 (0 gained/lost). Stories: 0 recorded in Metricool.
-- Queue: Sat 12 seria post · Mon 14 #23 SCHEDULED 10:00; nothing after Mon 14 → queue runs out within 3 days, and Content Studio Mon 14 drafts only clear Tue 15 08:52 → Tue 15 would sit empty. **Built Reel #24 „Imię Zosi: 5 razy.”** (raw/reel24; frame 1 = praise comment readable, search „zosi” → Pasujące: 5 → team row 4,6 / 21 / +0,2; 8.9 s) as Metricool DRAFT Tue 15 10:00 (id 464207054, uuid 8177456964112565021), sent to Toko 18:05 with Story (stories/2026-12-week51/tapmi-story-reel24.png). Test: does a *praise* comment in frame 1 hold like the complaint openings?
+- Queue: Sat 12 seria post · Mon 14 #23 SCHEDULED 10:00; nothing after Mon 14 → queue runs out within 3 days, and Content Studio Mon 14 drafts only clear Tue 15 08:52 → Tue 15 would sit empty. **Built Reel #24 „Imię Zosi: 5 razy.”** (raw/reel24; frame 1 = praise comment readable, search „zosi” → Pasujące: 5 → team row 4,6 / 21 / +0,2; 8.9 s) as Metricool DRAFT Tue 15 10:00 (id 464207054, uuid 8177456964112565021), sent to Toko 17:56 with Story (stories/2026-12-week51/tapmi-story-reel24.png). Test: does a *praise* comment in frame 1 hold like the complaint openings?
 - Best time Tue: 10:00 (4942) best. Nothing moved.
 - Content Studio Mon 14: #23 and #24 already built — don't rebuild; fill Wed 16+.

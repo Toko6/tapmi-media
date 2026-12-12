@@ -609,3 +609,11 @@
 - Queue: Sat 12 seria post · Mon 14 #23 SCHEDULED 10:00; nothing after Mon 14 → queue runs out within 3 days, and Content Studio Mon 14 drafts only clear Tue 15 08:52 → Tue 15 would sit empty. **Built Reel #24 „Imię Zosi: 5 razy.”** (raw/reel24; frame 1 = praise comment readable, search „zosi” → Pasujące: 5 → team row 4,6 / 21 / +0,2; 8.9 s) as Metricool DRAFT Tue 15 10:00 (id 464207054, uuid 8177456964112565021), sent to Toko 17:56 with Story (stories/2026-12-week51/tapmi-story-reel24.png). Test: does a *praise* comment in frame 1 hold like the complaint openings?
 - Best time Tue: 10:00 (4942) best. Nothing moved.
 - Content Studio Mon 14: #23 and #24 already built — don't rebuild; fill Wed 16+.
+
+## 2026-12-12 (Sat, ~17:57, Daily Growth Check)
+- **Reel #22 „48 ocen w tydzień.” day 1: 81 views / 62 reach / 1 like, 31.1% past 3 s, avg 3.7 s** — partial push (below #20/#21, above the non-pushed 20–35 range). Frame 1 = „Pasujące: 48” list view (a number + list, no single big complaint sentence) → consistent with the rule: the sentence-first openings (#20 49%) hold best; number/list openings land ~31–37%.
+- „5 skarg” carousel settled 18 / 4 / 1 interaction, 0 saves/shares. Account Fri 11: 80 views / 62 reach. Followers 7 (0 gained/lost). Stories: 0 recorded.
+- Sat 12 „Panel w 8 sekund” series post PUBLISHED 10:00 (https://www.instagram.com/p/Dg18REfDbKr/); analytics lag — judge follows Sun/Mon (Toko asked to pin it).
+- Reel #24 (Tue 15) DRAFT → SCHEDULED 17:56 (sent Fri 11 17:56, no objection; new id 465377562). Queue: Mon 14 #23 · Tue 15 #24 (10:00). Content Studio Mon 14 drafts clear Tue 15 → Wed 16+, so no fallback build. Sun 13 empty (weakest slot, 2582).
+- Best time unchanged: 10:00 best every day. Nothing moved. Stories for #23/#24 already sent → no message to Toko.
+- Changed: Reel #24 → scheduled.

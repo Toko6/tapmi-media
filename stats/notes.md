@@ -617,3 +617,11 @@
 - Reel #24 (Tue 15) DRAFT → SCHEDULED 17:56 (sent Fri 11 17:56, no objection; new id 465377562). Queue: Mon 14 #23 · Tue 15 #24 (10:00). Content Studio Mon 14 drafts clear Tue 15 → Wed 16+, so no fallback build. Sun 13 empty (weakest slot, 2582).
 - Best time unchanged: 10:00 best every day. Nothing moved. Stories for #23/#24 already sent → no message to Toko.
 - Changed: Reel #24 → scheduled.
+
+## 2026-12-13 (Sun, ~17:55, Daily Growth Check)
+- **„Panel w 8 sekund” series post (Sat 12) day 1: 9 views / 2 reach / 1 interaction, 0 follows, 0 saves/shares** — follower-only reach like every single/carousel post; the series intro didn't convert anyone (but almost no non-followers saw it). Follow test now depends on Reels #23/#24 (series line in caption + end card) reaching non-followers.
+- #22 settled 81 / 62, 31.1%, avg 3.7 s. #21 143 / 108, #20 127 / 105 — flat. Account Sat 12: 9 views / 2 reach (non-Reel day ≈ empty). Followers 7 (0 gained/lost). Stories: 0 recorded.
+- Queue: Mon 14 Reel #23 (id 461161242) · Tue 15 Reel #24 (id 465377562), both SCHEDULED 10:00; no drafts pending. Wed 16+ empty but Content Studio Mon 14 08:45 builds it (drafts clear Tue 15) → no fallback build, avoids duplicate work.
+- Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved (page not stalled: Sun is the planned gap; Mon/Tue Reels already at the best hour).
+- Note for Content Studio: single/carousel posts keep landing at 2–4 reach; Reels with ONE readable sentence in frame 1 are the only thing that reaches non-followers → weight Wed 16+ toward Reels.
+- Changed: nothing. No message to Toko.

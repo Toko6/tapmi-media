@@ -249,3 +249,31 @@ What to change (week 7–13 Dec):
 3. One save-bait carousel only (Thu 10 „5 skarg, które lubią wracać”), explicit „Zapisz / wyślij” CTA — test whether saves move at all.
 4. Footage requested for Reel #23 (fresh 1★ → note → Załatwione) and #24 (search „zosi” → 5 praises) for 14–16 Dec.
 5. Paid: Reel #18 replaces #9 as creative A in the proposal (same hold, better avg watch); still blocked on FB Page + payment method.
+
+## Week 7–13 Dec 2026 (written Mon 14 Dec, Content Studio)
+
+Numbers (Metricool, as of 14 Dec ~08:45; lifetime per post):
+| Post | Type | Views | Reach | Likes | Com. | Saves | Shares | 3-s rate | Avg watch |
+|---|---|---|---|---|---|---|---|---|---|
+| Reel #19 „3 niskie oceny w sobotę” (7 Dec) | Reel | 28 | 22 | 0 | 0 | 0 | 0 | 8.7% | 2.4 s / 9.5 |
+| **Reel #20 „Nowa kelnerka. Pierwsze 2★.” (8 Dec)** | Reel | **127** | **105** | 1 | 0 | 0 | 0 | **49.1%** | 4.5 s / 8.0 |
+| **Reel #21 „„Czekaliśmy 40 minut”?” (9 Dec)** | Reel | **143** | **108** | 1 | 0 | 0 | 0 | 36.1% | 4.0 s / 7.7 |
+| „5 skarg” carousel (10 Dec) | Carousel | 18 | 4 | 1 | 0 | 0 | 0 | – | – |
+| Reel #22 „48 ocen w tydzień.” (11 Dec) | Reel | 81 | 62 | 1 | 0 | 0 | 0 | 31.1% | 3.7 s / 7.2 |
+| „Panel w 8 sekund” series post (12 Dec) | Single | 9 | 2 | 1 | 0 | 0 | 0 | – | – |
+- 6 feed posts (Mon–Sat 10:00). Non-follower reach ≈ 300 (#20+#21+#22). Followers 7 → 7 (0 gained/lost). Stories: 0 in Metricool. 0 saves/shares/comments. Owner conversations / demo requests: none known.
+- Goals: posts/week 6 ✅ · Reels 35%+ past 3 s: 2 of 4 (#20, #21) · saves+shares 0 ❌ · owner conversations 0 ❌ · demo requests 0 ❌.
+
+What worked:
+- Three Reels in a row got Instagram test pushes (#20, #21, #22 partial) — best week for reach so far. ONE readable complaint sentence in frame 1 (#20, 49%) holds best; a results list (#21 36%) or a count (#22 31%) holds less but still pushes.
+
+What didn't:
+- #19 (three stacked cards) 8.7% — lists in frame 1 kill the hold.
+- Still 0 follows from ~300 non-follower reach; the series post reached only 2 people (followers). Save-bait carousel: 0 saves at 4 reach.
+- Carousels/singles stay at 2–4 reach; Stories still not posted.
+
+What to change (week 14–20 Dec):
+1. 3 Reels + 1 carousel + 1 single: Mon 14 #23 (sentence) · Tue 15 #24 (praise sentence — test) · Wed 16 #25 „„Długo czekaliśmy.”” (sentence + guest view) · Thu 17 „Średnia spadła” carousel · Fri 18 #26 „Łucja: 3,3★. Zwolnić?” (number + provocative question — compare with #20) · Sat 19 weekly-email single.
+2. Keep the series follow line in captions; judge follows after #23–#26. If still 0 by 21 Dec, test a stronger profile reason (bio line naming the series) — propose to Toko.
+3. Footage requested for Christmas week: raw/reel27 („Rachunek czekał 20 minut.” → search „rachun” → 3 waiters, Mon 21) and raw/reel28 (3★ „muzyka za głośna” → tap 3★ → search „muzy”, Wed 23). Demo Recorder Tue 15 / Fri 18. Christmas week: ~3 posts (Mon 21, Tue 22, Wed 23), 24–27 off.
+4. Paid: no new update — no Reel beat #18's 5.9 s avg watch (#20 had a better 3-s rate but less reach). Still blocked on FB Page + payment method.

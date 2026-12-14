@@ -625,3 +625,11 @@
 - Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved (page not stalled: Sun is the planned gap; Mon/Tue Reels already at the best hour).
 - Note for Content Studio: single/carousel posts keep landing at 2–4 reach; Reels with ONE readable sentence in frame 1 are the only thing that reaches non-followers → weight Wed 16+ toward Reels.
 - Changed: nothing. No message to Toko.
+
+## 2026-12-14 (Mon, ~17:55, Daily Growth Check)
+- Mon 14 Reel #23 „1★ sprzed 5 minut.” PUBLISHED 10:00 (https://www.instagram.com/reel/Dg7F93KO-5_/). Analytics lag: 6 views / 3 reach, 66.7% past 3 s, avg 7.1 s (tiny sample) — judge day 1 on Tue.
+- #20/#21/#22/#19 flat (127/105, 143/108, 81/62, 28/22). Account Sun 13 (empty day): 2 views / 1 reach. Followers 7 (0 gained/lost). Stories: 0 recorded.
+- Queue: Tue 15 #24 SCHEDULED 10:00 · Wed 16 #25 / Thu 17 „Średnia spadła” / Fri 18 #26 / Sat 19 „Twój tydzień” = Metricool DRAFTS sent to Toko Mon 14 08:53 → only ~9 h, NOT switched today; switch on Tue 15 17:52 run if no objection. Queue runs to Sat 19 (>3 days) → no fallback build. raw/reel27 + raw/reel28 still „requested” (Demo Recorder Tue 15) → build #27 for Mon 21 once delivered.
+- Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved (all slots already at the best hour; page not stalled).
+- Stories: images for #24–Sat 19 already sent → no message to Toko.
+- Changed: nothing.

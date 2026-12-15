@@ -633,3 +633,11 @@
 - Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved (all slots already at the best hour; page not stalled).
 - Stories: images for #24–Sat 19 already sent → no message to Toko.
 - Changed: nothing.
+
+## 2026-12-15 (Tue, ~17:55, Daily Growth Check)
+- **Reel #23 „1★ sprzed 5 minut.” day 1: 29 views / 22 reach / 1 like, 31.8% past 3 s, avg 3.8 s — no push.** Frame 1 = one readable complaint sentence (pattern of #20) but the first cut is a tap on „Dodaj notatkę” — the sentence alone isn't enough; #20/#21 also had a strong "problem → number" arc. Watch whether search-based Reels (#18, #21: one word → count) keep outperforming handle-the-rating Reels (#19, #23).
+- Reel #24 „Imię Zosi: 5 razy.” (praise opening) published 10:00 (https://www.instagram.com/reel/Dg9qfkHhUa6/); early: 11 views / 8 reach, 50% past 3 s, avg 6.6 s (tiny sample) — judge Wed.
+- Account Mon 14: 20 views / 14 reach. Followers 7 (0 gained/lost). Stories: 0 recorded.
+- Content Studio Mon 14 drafts (sent 14 Dec 08:53, no objection) → SCHEDULED 17:53: Wed 16 #25 (new id 469793865), Thu 17 „Średnia spadła” (469793874), Fri 18 #26 (469793894), Sat 19 „Twój tydzień” (469793926), all 10:00.
+- raw/reel27 + reel28 delivered today → **built Reel #27 „„Rachunek czekał 20 minut.”” (9.0 s, search pattern like #18/#21: sentence in frame 1 → „rachun” → Pasujące: 3 → 3 waiters = process, not person)** as Metricool DRAFT Mon 21 10:00, sent to Toko with Story. #28 left for Content Studio Mon 21 (Wed 23).
+- Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved.

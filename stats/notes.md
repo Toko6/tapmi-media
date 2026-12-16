@@ -641,3 +641,11 @@
 - Content Studio Mon 14 drafts (sent 14 Dec 08:53, no objection) → SCHEDULED 17:53: Wed 16 #25 (new id 469793865), Thu 17 „Średnia spadła” (469793874), Fri 18 #26 (469793894), Sat 19 „Twój tydzień” (469793926), all 10:00.
 - raw/reel27 + reel28 delivered today → **built Reel #27 „„Rachunek czekał 20 minut.”” (9.0 s, search pattern like #18/#21: sentence in frame 1 → „rachun” → Pasujące: 3 → 3 waiters = process, not person)** as Metricool DRAFT Mon 21 10:00 (id 469797914), sent to Toko 17:58 with Story. #28 left for Content Studio Mon 21 (Wed 23).
 - Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved.
+
+## 2026-12-16 (Wed, ~17:55, Daily Growth Check)
+- **Reel #24 „Imię Zosi: 5 razy.” day 1: 141 views / 118 reach / 1 like, 47.9% past 3 s, avg 4.3 s — test push (5th pushed Reel).** Praise sentence in frame 1 holds as well as a complaint sentence (#20 49.5%) → the rule is "one readable guest SENTENCE in frame 1 + search → count", not complaint-only. Search-to-count Reels (#18, #21, #24) keep pushing; handle-the-rating Reels (#19, #23) don't. 0 follows again.
+- Reel #25 „„Długo czekaliśmy.”” published 10:00 (https://www.instagram.com/reel/DhAPDnDNQoJ/); analytics not in yet — judge Thu.
+- Account Tue 15: 150 views / 126 reach (pushed-Reel day). Followers 7 (0 gained/lost) — ~420 non-follower reach on #20–#24 with 0 follows → bio/series line proposal at Content Studio Mon 21 stays on.
+- Stories: 0 recorded.
+- Reel #27 (Mon 21) DRAFT → SCHEDULED 17:58 (sent Tue 15 17:58, no objection; new id 471492662). Queue: Thu 17 carousel · Fri 18 #26 · Sat 19 single · Mon 21 #27, all 10:00. Content Studio Mon 21 builds Tue 22/Wed 23 → no fallback build (queue >3 days).
+- Best time unchanged: 10:00 best every day. Nothing moved. All upcoming posts already have Story images sent → no message to Toko.

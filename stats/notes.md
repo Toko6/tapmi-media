@@ -649,3 +649,10 @@
 - Stories: 0 recorded.
 - Reel #27 (Mon 21) DRAFT → SCHEDULED 17:58 (sent Tue 15 17:58, no objection; new id 471492662). Queue: Thu 17 carousel · Fri 18 #26 · Sat 19 single · Mon 21 #27, all 10:00. Content Studio Mon 21 builds Tue 22/Wed 23 → no fallback build (queue >3 days).
 - Best time unchanged: 10:00 best every day. Nothing moved. All upcoming posts already have Story images sent → no message to Toko.
+
+## 2026-12-17 (Thu, ~17:55, Daily Growth Check)
+- **Reel #25 „„Długo czekaliśmy.” Napisał to Tobie.” day 1: 91 views / 72 reach / 0 likes, 16.7% past 3 s, avg 3.9 s — weak hold, small push only.** Frame 1 had a readable complaint sentence, but the middle segment is the GUEST page (2★ + message) — guest-page footage loses viewers again (#12 14.3%). Rule: after the sentence, stay in the OWNER panel; search → count arc (#18, #21, #24) is what pushes. #24 settled 141 / 118, 47.9%.
+- „Średnia spadła” carousel published 10:00 (https://www.instagram.com/p/DhC0awQF2gh/); early 5 views / 2 reach / 1 interaction — carousels stay at follower reach.
+- Account Wed 16: 87 views / 72 reach. Followers 7 (0 gained/lost). Stories: 0 recorded.
+- Queue: Fri 18 #26 · Sat 19 „Twój tydzień” · Mon 21 #27 — all SCHEDULED 10:00. No drafts pending. Queue ends Mon 21 (4 days) → no fallback build today; if Content Studio hasn't filled Tue 22/Wed 23 by Fri 18/Sat 19 run, build #28 from raw/reel28 (search pattern, stay in owner panel).
+- Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved. All upcoming posts already have Story images sent → no message to Toko.

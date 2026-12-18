@@ -656,3 +656,11 @@
 - Account Wed 16: 87 views / 72 reach. Followers 7 (0 gained/lost). Stories: 0 recorded.
 - Queue: Fri 18 #26 · Sat 19 „Twój tydzień” · Mon 21 #27 — all SCHEDULED 10:00. No drafts pending. Queue ends Mon 21 (4 days) → no fallback build today; if Content Studio hasn't filled Tue 22/Wed 23 by Fri 18/Sat 19 run, build #28 from raw/reel28 (search pattern, stay in owner panel).
 - Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved. All upcoming posts already have Story images sent → no message to Toko.
+
+## 2026-12-18 (Fri, ~17:55, Daily Growth Check)
+- Reel #26 „Łucja: 3,3★. Zwolnić?” published 10:00 (https://www.instagram.com/reel/DhFZFzABqN2/); analytics not in yet (0) — judge Sat 19 (number + question opening vs sentence).
+- #25 settled 91 / 72, 16.7%. #24 141 / 119, 47.9%. „Średnia spadła” carousel day 1: 10 views / 3 reach / 1 interaction, 0 saves/shares — follower reach again.
+- Account Thu 17 (carousel day): 10 views / 4 reach (≈ empty day, as every non-Reel day). Followers 7 (0 gained/lost). Stories: 0 recorded.
+- Queue: Sat 19 single · Mon 21 #27 SCHEDULED 10:00; nothing after Mon 21 (within 3 days) → **built Reel #28 „Muzyka za głośna.”** (8.2 s, raw/reel28: Łucja 3★ sentence readable in frame 1 → tap 3★ (Pasujące: 4) → „muzy” + Enter (Pasujące: 3, highlighted) → insight „3★ to nie „ok””; stays in the OWNER panel the whole time, search → count arc like #18/#21/#24). Metricool DRAFT **Tue 22 10:00** (id 474793630, uuid -3388258231854152251), sent to Toko 17:57 with Story. Put on Tue 22 (not Wed 23) so the run-up to Christmas has no gap; Content Studio Mon 21 may add Wed 23.
+- Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved.
+- Changed: new DRAFT Reel #28 (Tue 22). Message to Toko: Reel + caption + Story + music reminder.

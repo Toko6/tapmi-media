@@ -671,3 +671,10 @@
 - Account Fri 18: 58 views / 52 reach. Followers 7 (0 gained/lost). Stories: 0 recorded.
 - Reel #28 (Tue 22) DRAFT → SCHEDULED 17:57 after the 24 h window (sent Fri 18 17:57, no objection; new id 476075900). Queue: Mon 21 #27 · Tue 22 #28, both 10:00. Wed 23 left to Content Studio Mon 21; 24–27 off (Christmas). Queue covers the next 3 days → no fallback build.
 - Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved. Story images for Mon 21 + Tue 22 already sent → no message to Toko.
+
+## 2026-12-20 (Sun, ~17:55, Daily Growth Check)
+- Reel #26 settled 63 / 52 / 2 likes, 32.1%, avg 3.5 s — no push confirmed (number + question opening ≈ #22/#23).
+- „Twój tydzień” single post (Sat 19): 3 views / 2 reach / 1 interaction, 0 saves/shares/follows — single posts stay at follower reach.
+- Account Sat 19: 8 views / 3 reach (non-Reel day ≈ empty). Followers 7 (0 gained/lost). Stories: 0 recorded.
+- Queue: Mon 21 #27 · Tue 22 #28, both SCHEDULED 10:00, no drafts pending. Wed 23 is Content Studio's slot tomorrow (Mon 08:53 send → 24 h passes Tue 08:53 → Wed 10:00 fits) → no fallback build today to avoid a duplicate; if Content Studio hasn't added Wed 23 by the Mon 21 run, build it then from unused clips. 24–27 off (Christmas).
+- Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved. Story images for #27/#28 already sent → no message to Toko.

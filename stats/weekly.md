@@ -277,3 +277,33 @@ What to change (week 14–20 Dec):
 2. Keep the series follow line in captions; judge follows after #23–#26. If still 0 by 21 Dec, test a stronger profile reason (bio line naming the series) — propose to Toko.
 3. Footage requested for Christmas week: raw/reel27 („Rachunek czekał 20 minut.” → search „rachun” → 3 waiters, Mon 21) and raw/reel28 (3★ „muzyka za głośna” → tap 3★ → search „muzy”, Wed 23). Demo Recorder Tue 15 / Fri 18. Christmas week: ~3 posts (Mon 21, Tue 22, Wed 23), 24–27 off.
 4. Paid: no new update — no Reel beat #18's 5.9 s avg watch (#20 had a better 3-s rate but less reach). Still blocked on FB Page + payment method.
+
+## Week 14–20 Dec 2026 (written Mon 21 Dec, Content Studio)
+
+Numbers (Metricool, as of 21 Dec ~08:45; lifetime per post):
+| Post | Type | Views | Reach | Likes | Com. | Saves | Shares | 3-s rate | Avg watch |
+|---|---|---|---|---|---|---|---|---|---|
+| Reel #23 „1★ sprzed 5 minut.” (14 Dec) | Reel | 29 | 22 | 1 | 0 | 0 | 0 | 31.8% | 3.8 s / 8.4 |
+| **Reel #24 „Imię Zosi: 5 razy.” (15 Dec)** | Reel | **141** | **120** | 1 | 0 | 0 | 0 | **47.9%** | 4.3 s / 8.9 |
+| Reel #25 „„Długo czekaliśmy.”” (16 Dec) | Reel | 91 | 72 | 0 | 0 | 0 | 0 | 16.7% | 3.9 s / 8.2 |
+| „Średnia spadła” carousel (17 Dec) | Carousel | 10 | 3 | 1 | 0 | 0 | 0 | – | – |
+| Reel #26 „Łucja: 3,3★. Zwolnić?” (18 Dec) | Reel | 63 | 52 | 2 | 0 | 0 | 0 | 32.1% | 3.5 s / 8.4 |
+| „Twój tydzień” single (19 Dec) | Single | 3 | 2 | 1 | 0 | 0 | 0 | – | – |
+- Account reach/day Mon–Sat: 14, 126, 72, 4, 52, 3 (Sun 20 not in yet). Followers 7 → 7 (0 gained/lost). Stories recorded: 0.
+- Goals: posts/week 6 ✅ · Reels 35%+ past 3 s: 1 of 4 (#24) ❌ · saves+shares 0 ❌ · owner conversations / demo requests: none known ❌.
+
+What worked:
+- #24: one readable guest sentence + search → count, entirely in the owner panel. Praise held about as well as complaints did (#18 48.4%, #20 49.1%).
+
+What didn't:
+- #25: sentence in frame 1 but 16.7%. It cuts to the guest page after the opening; #12 (guest page) was also weak. Two Reels, so a working assumption, not proof.
+- #23 (sentence + note/Załatwione, no search) 31.8% and #26 (number + question) 32.1%: no push.
+- 0 follows again. Carousel/single 2–3 reach.
+- Caution: these are single Reels with 20–120 reach each; differences of a few points are noise.
+
+What to change (21 Dec–4 Jan):
+1. Reels only on the search → count arc: #27 (Mon 21), #28 (Tue 22), #29 „Pierogi trochę zimne.” (Wed 23, opposite insight: a one-off, not a pattern). 24–27 Dec off.
+2. Footage requested: raw/reel30 (Mon 28), reel31 (Wed 30, praise of a dish), reel32 (Mon 4 Jan). Daily Growth Check builds #30/#31 when delivered.
+3. Carousel Tue 29 „3 postanowienia na 2027” tests real panel cards on the slides instead of text only.
+4. 0 follows → bio line naming the series proposed to Toko 21 Dec.
+5. Paid: no new update. #24 (47.9%, 4.3 s) doesn't beat #18 (48.4%, 5.9 s) → #18 stays creative A. Blocked on FB Page + payment method. Nothing spent.

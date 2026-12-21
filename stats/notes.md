@@ -678,3 +678,10 @@
 - Account Sat 19: 8 views / 3 reach (non-Reel day ≈ empty). Followers 7 (0 gained/lost). Stories: 0 recorded.
 - Queue: Mon 21 #27 · Tue 22 #28, both SCHEDULED 10:00, no drafts pending. Wed 23 is Content Studio's slot tomorrow (Mon 08:53 send → 24 h passes Tue 08:53 → Wed 10:00 fits) → no fallback build today to avoid a duplicate; if Content Studio hasn't added Wed 23 by the Mon 21 run, build it then from unused clips. 24–27 off (Christmas).
 - Best time unchanged: 10:00 best every day (Fri 6734, Wed 6506, Thu 6275, Mon 5528, Tue 4942, Sat 3409, Sun 2582). Nothing moved. Story images for #27/#28 already sent → no message to Toko.
+
+## 2026-12-21 (Mon, ~17:55, Daily Growth Check)
+- **Reel #27 „„Rachunek czekał 20 minut.”” published 10:00 (https://www.instagram.com/reel/DhNHJaUxZ37/); same day (~8 h): 105 views / 64 reach / 0 likes, 52.9% past 3 s, avg 4.1 s** — highest 3-s rate so far and already being pushed. Early figure, judge finally Tue 22. Supports the rule: one guest sentence in frame 1, then search → count in the owner panel.
+- #23–#26 and both feed posts unchanged. Account Sun 20 (no post): 0 reach. Followers 7 (0 gained/lost). Stories: 0 recorded.
+- Queue: Tue 22 #28 SCHEDULED · Wed 23 #29 and Tue 29 „postanowienia” carousel DRAFT, sent to Toko today 08:49, so the 24 h window is still open → left as drafts; switch them in the Tue 22 17:52 run (before Wed 10:00).
+- 24–27 off on purpose (Christmas). raw/reel30, 31, 32 still „requested” → #30 (Mon 28) and #31 (Wed 30) can't be built yet.
+- Best time unchanged: 10:00 best every day (Tue 4942, Wed 6506, Mon 5528). Nothing moved. All Story images already sent → no message to Toko.

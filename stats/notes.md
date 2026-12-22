@@ -685,3 +685,12 @@
 - Queue: Tue 22 #28 SCHEDULED · Wed 23 #29 and Tue 29 „postanowienia” carousel DRAFT, sent to Toko today 08:49, so the 24 h window is still open → left as drafts; switch them in the Tue 22 17:52 run (before Wed 10:00).
 - 24–27 off on purpose (Christmas). raw/reel30, 31, 32 still „requested” → #30 (Mon 28) and #31 (Wed 30) can't be built yet.
 - Best time unchanged: 10:00 best every day (Tue 4942, Wed 6506, Mon 5528). Nothing moved. All Story images already sent → no message to Toko.
+
+## 2026-12-22 (Tue, ~17:55, Daily Growth Check)
+- **Reel #27 „Rachunek” day 2: 135 views / 107 reach / 1 like, 42.1% past 3 s, avg 4.2 s** — pushed (5th push; sentence → search → count arc again). Rate settled down from the early 52.9% to 42%, still in the top group (#9, #14, #18, #20, #24).
+- Reel #28 „Muzyka za głośna.” published 10:00 (https://www.instagram.com/reel/DhPr2G-KGZk/); Metricool shows only 9 views / 1 reach so far (data looks barely ingested, timestamp ~10:02) — judge Wed 23.
+- Account Mon 21: 135 views / 107 reach. Followers 7 (0 gained/lost). Stories: 0 recorded.
+- Approvals: Wed 23 Reel #29 + Tue 29 „postanowienia” carousel were sent to Toko Mon 21 08:49, no objection recorded → SCHEDULED 17:53 (new ids 480840752, 480840768).
+- raw/reel30, 31, 32 delivered today → **built Reel #30 „Strasznie zimno.”** (Mon 28, 8.8 s; search „okn” → 3 waiters, same window table → fix the place, not the team) and **Reel #31 „Sernik jak u mamy!”** (Wed 30, 9.1 s; praise of a dish → search „sernik” → 4 → recommend it). Both Metricool DRAFT 10:00 (ids 480847916, 480847984), sent to Toko 17:58 with Story images + music reminder. Built early (not Sat 26) so the 24 h window is safe over Christmas.
+- Queue after this: Wed 23 #29 · (24–27 off) · Mon 28 #30 · Tue 29 carousel · Wed 30 #31 · Thu 31/Fri 1 off · Mon 4 Jan #32 (raw/reel32 delivered; not built yet — build in a later run, send by Sat 2 Jan).
+- Best time unchanged: 10:00 best (Mon 5528, Tue 4942, Wed 6506). Nothing moved.

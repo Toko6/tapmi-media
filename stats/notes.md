@@ -694,3 +694,11 @@
 - raw/reel30, 31, 32 delivered today → **built Reel #30 „Strasznie zimno.”** (Mon 28, 8.8 s; search „okn” → 3 waiters, same window table → fix the place, not the team) and **Reel #31 „Sernik jak u mamy!”** (Wed 30, 9.1 s; praise of a dish → search „sernik” → 4 → recommend it). Both Metricool DRAFT 10:00 (ids 480847916, 480847984), sent to Toko 17:58 with Story images + music reminder. Built early (not Sat 26) so the 24 h window is safe over Christmas.
 - Queue after this: Wed 23 #29 · (24–27 off) · Mon 28 #30 · Tue 29 carousel · Wed 30 #31 · Thu 31/Fri 1 off · Mon 4 Jan #32 (raw/reel32 delivered; not built yet — build in a later run, send by Sat 2 Jan).
 - Best time unchanged: 10:00 best (Mon 5528, Tue 4942, Wed 6506). Nothing moved.
+
+## 2026-12-23 (Wed, ~17:59, Daily Growth Check)
+- **Reel #28 „Muzyka za głośna.” day 1–2: 125 views / 100 reach / 1 like, 33.0% past 3 s, avg 3.9 s** — reach push (100) but hold only ~33%, below the sentence → search → count leaders (#27 42%, #24 48%). Difference vs #27: frame-1 sentence is a 3★ (mixed „Jedzenie super, ale…”) and the middle step is a star-chip tap before the search → two actions dilute it. Keep: ONE action (search) after the sentence.
+- **Reel #29 „Pierogi trochę zimne.” published 10:00 (https://www.instagram.com/reel/DhSRQozTZuo/); ~8 h: 68 views / 56 reach / 2 likes, 32.1%, avg 4.0 s** — Christmas Eve-eve, judge Thu 24. Opposite-insight test (one-off, not a pattern) so far ≈ #28.
+- #27 settled 135 / 107, 42.1%. Followers 7 (0 gained/lost). Stories: 0 recorded. 0 saves/shares/comments.
+- Approvals: Reel #30 (Mon 28) + Reel #31 (Wed 30) sent to Toko Tue 22 17:58, no objection recorded → SCHEDULED 17:59 (new ids 482769677, 482769695).
+- Queue: (24–27 off, Christmas) · Mon 28 #30 · Tue 29 carousel · Wed 30 #31 · Thu 31/Fri 1 off · Mon 4 Jan #32 (raw/reel32 delivered, not built; queue has >3 days, build by Fri 1 / Sat 2 for sending). No fallback build today.
+- Best time unchanged: 10:00 best every day (Mon 5528, Tue 4942, Wed 6506). Nothing moved. Story images for all queued posts already sent → no message to Toko.

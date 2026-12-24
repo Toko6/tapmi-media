@@ -702,3 +702,9 @@
 - Approvals: Reel #30 (Mon 28) + Reel #31 (Wed 30) sent to Toko Tue 22 17:58, no objection recorded → SCHEDULED 17:59 (new ids 482769677, 482769695).
 - Queue: (24–27 off, Christmas) · Mon 28 #30 · Tue 29 carousel · Wed 30 #31 · Thu 31/Fri 1 off · Mon 4 Jan #32 (raw/reel32 delivered, not built; queue has >3 days, build by Fri 1 / Sat 2 for sending). No fallback build today.
 - Best time unchanged: 10:00 best every day (Mon 5528, Tue 4942, Wed 6506). Nothing moved. Story images for all queued posts already sent → no message to Toko.
+
+## 2026-12-24 (Thu, ~17:55, Daily Growth Check)
+- **Reel #29 „Pierogi trochę zimne.” day 2: 134 views / 107 reach / 2 likes, 34.6% past 3 s, avg 5.1 s** — reach push (same level as #27/#28, ~107) and 2nd-best avg watch ever (after #18 5.9 s), but 3-s rate mid (~35%). Opposite-insight („przepis jest dobry, zimny był jeden talerz”) holds viewers who stay; frame-1 hook is no stronger than #28. Three Reels in a row at ~100–107 reach → the account now gets a baseline non-follower test on every sentence → search Reel.
+- #28 settled 126 / 101, 32.7%. #27 135 / 107, 42.1%. Account Wed 23: 131 views / 108 reach. Followers 7 (0 gained/lost). Stories: 0 recorded. 0 saves/shares/comments.
+- Queue: (24–27 off, Christmas, kept on purpose) · Mon 28 #30 · Tue 29 carousel · Wed 30 #31 — all SCHEDULED 10:00, no drafts pending. Queue lasts >3 days → no new build today. Reel #32 (Mon 4 Jan, raw/reel32) still to build and send by Sat 2 Jan unless Content Studio Mon 28 does it.
+- Best time unchanged: 10:00 best (Mon 5528, Tue 4942, Wed 6506). Nothing moved. Story images for all queued posts already sent → no message to Toko.

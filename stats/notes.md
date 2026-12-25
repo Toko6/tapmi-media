@@ -708,3 +708,9 @@
 - #28 settled 126 / 101, 32.7%. #27 135 / 107, 42.1%. Account Wed 23: 131 views / 108 reach. Followers 7 (0 gained/lost). Stories: 0 recorded. 0 saves/shares/comments.
 - Queue: (24–27 off, Christmas, kept on purpose) · Mon 28 #30 · Tue 29 carousel · Wed 30 #31 — all SCHEDULED 10:00, no drafts pending. Queue lasts >3 days → no new build today. Reel #32 (Mon 4 Jan, raw/reel32) still to build and send by Sat 2 Jan unless Content Studio Mon 28 does it.
 - Best time unchanged: 10:00 best (Mon 5528, Tue 4942, Wed 6506). Nothing moved. Story images for all queued posts already sent → no message to Toko.
+
+## 2026-12-25 (Fri, Christmas, ~17:55, Daily Growth Check)
+- Reel #29 „Pierogi” settled 136 / 109 / 2 likes, 34.9% past 3 s, avg 5.0 s — push ended after day 2 (as usual). #27 135/107 42.1%, #28 126/101 32.7% unchanged.
+- Account Thu 24 (no post, Christmas Eve): 2 views / 2 reach — empty day ≈ 0, as expected. Followers 7 (0 gained/lost). Stories: 0 recorded. 0 saves/shares/comments.
+- Queue: (26–27 off, Christmas, kept on purpose — weekend + holiday, best-time scores lowest) · Mon 28 #30 · Tue 29 carousel · Wed 30 #31 — all SCHEDULED 10:00, no drafts pending, nothing to approve. Queue lasts >3 days → no new build. Reel #32 (Mon 4 Jan) still to build/send by Sat 2 Jan unless Content Studio Mon 28 does it.
+- Best time unchanged: 10:00 best (Mon 5528, Tue 4942, Wed 6506). Nothing moved; pulling #30 into Sat 26/Sun 27 not worth it (holiday weekend, 2.5–3.4k scores vs 5.5k Mon). Story images for all queued posts already sent → no message to Toko.

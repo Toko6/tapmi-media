@@ -714,3 +714,9 @@
 - Account Thu 24 (no post, Christmas Eve): 2 views / 2 reach — empty day ≈ 0, as expected. Followers 7 (0 gained/lost). Stories: 0 recorded. 0 saves/shares/comments.
 - Queue: (26–27 off, Christmas, kept on purpose — weekend + holiday, best-time scores lowest) · Mon 28 #30 · Tue 29 carousel · Wed 30 #31 — all SCHEDULED 10:00, no drafts pending, nothing to approve. Queue lasts >3 days → no new build. Reel #32 (Mon 4 Jan) still to build/send by Sat 2 Jan unless Content Studio Mon 28 does it.
 - Best time unchanged: 10:00 best (Mon 5528, Tue 4942, Wed 6506). Nothing moved; pulling #30 into Sat 26/Sun 27 not worth it (holiday weekend, 2.5–3.4k scores vs 5.5k Mon). Story images for all queued posts already sent → no message to Toko.
+
+## 2026-12-26 (Sat, ~17:55, Daily Growth Check)
+- No new posts since Wed 23. #29 136/109 34.9% avg 5.0 s, #28 126/101 32.7%, #27 135/107 42.1% — all flat (pushes end after day 2).
+- Account Fri 25 (Christmas, no post): 0 views / 0 reach. Followers 7 (0 gained/lost). Stories: 0 recorded. 0 saves/shares/comments.
+- Queue: Sun 27 off · Mon 28 #30 · Tue 29 carousel · Wed 30 #31 — all SCHEDULED 10:00, no drafts pending. Queue lasts 4 days → no new build. Reel #32 (Mon 4 Jan, raw/reel32) still to build/send by Sat 2 Jan unless Content Studio Mon 28 does it.
+- Best time: 10:00 best every day (Sun 2582, Mon 5528, Tue 4942, Wed 6506). Pulling #30 to Sun 27 not worth it (Sun score less than half of Mon, holiday weekend). Nothing moved, nothing sent to Toko.

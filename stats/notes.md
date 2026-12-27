@@ -720,3 +720,8 @@
 - Account Fri 25 (Christmas, no post): 0 views / 0 reach. Followers 7 (0 gained/lost). Stories: 0 recorded. 0 saves/shares/comments.
 - Queue: Sun 27 off · Mon 28 #30 · Tue 29 carousel · Wed 30 #31 — all SCHEDULED 10:00, no drafts pending. Queue lasts 4 days → no new build. Reel #32 (Mon 4 Jan, raw/reel32) still to build/send by Sat 2 Jan unless Content Studio Mon 28 does it.
 - Best time: 10:00 best every day (Sun 2582, Mon 5528, Tue 4942, Wed 6506). Pulling #30 to Sun 27 not worth it (Sun score less than half of Mon, holiday weekend). Nothing moved, nothing sent to Toko.
+
+## 2026-12-27 (Sun, ~18:00, Daily Growth Check)
+- No new posts since Wed 23. #29 136/109 34.9% avg 5.0 s, #28 126/101 32.7%, #27 135/107 42.1% — flat. Account Sat 26 (no post): 0 / 0. Followers 7 (0 gained/lost). Stories: 0 recorded. 0 saves/shares/comments.
+- Queue: Mon 28 #30 · Tue 29 carousel · Wed 30 #31 — all SCHEDULED 10:00; after Wed 30 the queue was empty (Thu 31/Fri 1 off on purpose) → runs out within 3 days → **built Reel #32 „Nikt nie podszedł.”** (Mon 4 Jan 10:00, 8.8 s; raw/reel32: Michał 2★ sentence in frame 1 → search „podszed” → Pasujące: 3 → 3 waiters, same Saturday hour 19:10–19:50 → staffing, not a person). ONE action after the sentence (lesson from #28). Metricool DRAFT id 488459384, uuid 1787310861217386007; sent to Toko 17:56 with Story image + music reminder. Built now (not Sat 2) so the 24 h window is safe over New Year and Content Studio Mon 28 doesn't need to.
+- Best time unchanged: 10:00 best every day (Mon 5528, Tue 4942, Wed 6506, Thu 6275, Fri 6734). Nothing moved.

@@ -1,6 +1,6 @@
 # DRAFT — Tue 5 Jan 2027 10:00 — carousel „Jedna skarga to pech. Trzy — to wzór.”
 
-Status: DRAFT (Metricool) — made by Content Studio Mon 28 Dec 2026. Sent to Toko Mon 28 Dec. Goes live unless he says no within 24 h.
+Status: DRAFT (Metricool) — made by Content Studio Mon 28 Dec 2026. Metricool DRAFT id 489475698, uuid -6431794388443118154. **Sent to Toko Mon 28 Dec 08:53**. Goes live unless he says no within 24 h.
 Visual: 6 slides 1080x1350: cover · 1 Weź jedno słowo ze skargi (raw/reel27 search „rachun”) · 2 Policz, ile razy wraca (raw/reel27 Pasujące: 3) · 3 Sprawdź, kto obsługiwał (raw/reel30 „okn”, 3 waiters) · 3 skargi z demo → 3 naprawy (rachunek / okno / grafik 19:00) · W TapMi + save CTA. Real demo cards, labelled demo. Recap of the series arc, save bait.
 Story: stories/2027-01-week01/tapmi-story-wzor.png.
 

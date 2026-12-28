@@ -725,3 +725,10 @@
 - No new posts since Wed 23. #29 136/109 34.9% avg 5.0 s, #28 126/101 32.7%, #27 135/107 42.1% — flat. Account Sat 26 (no post): 0 / 0. Followers 7 (0 gained/lost). Stories: 0 recorded. 0 saves/shares/comments.
 - Queue: Mon 28 #30 · Tue 29 carousel · Wed 30 #31 — all SCHEDULED 10:00; after Wed 30 the queue was empty (Thu 31/Fri 1 off on purpose) → runs out within 3 days → **built Reel #32 „Nikt nie podszedł.”** (Mon 4 Jan 10:00, 8.8 s; raw/reel32: Michał 2★ sentence in frame 1 → search „podszed” → Pasujące: 3 → 3 waiters, same Saturday hour 19:10–19:50 → staffing, not a person). ONE action after the sentence (lesson from #28). Metricool DRAFT id 488459384, uuid 1787310861217386007; sent to Toko 17:56 with Story image + music reminder. Built now (not Sat 2) so the 24 h window is safe over New Year and Content Studio Mon 28 doesn't need to.
 - Best time unchanged: 10:00 best every day (Mon 5528, Tue 4942, Wed 6506, Thu 6275, Fri 6734). Nothing moved.
+
+## 2026-12-28 (Mon, ~17:55, Daily Growth Check)
+- **Reel #30 „Strasznie zimno.” did NOT publish at 10:00** — Metricool status ERROR „You have reached your Metricool account limit.” (monthly publishing limit of the plan, most likely; every update creates a new post id, which may count too). Nothing on the account today.
+- Action: moved #30 (same content) to **Sat 2 Jan 10:00** (new id 490378649), assuming the limit resets with the new month. Tue 29 carousel + Wed 30 #31 left in place (they may fail the same way; the next runs re-check and move them to January if so). Told Toko: he can post #30 by hand (then the Sat 2 copy goes back to draft), and that a plan upgrade is his decision (money).
+- Reel #32 (Mon 4 Jan) switched to SCHEDULED (24 h window ended Sun 17:56 → new id 490377798). Updates still work; only publishing is blocked.
+- Stats flat: #27 135/107 42.1%, #28 126/101 32.7%, #29 136/109 34.9% avg 5.0 s. Followers 7. Stories 0. 0 saves/shares/comments.
+- Tue 5 carousel + Fri 8 single: sent 08:53 today → switch Tue 29 17:52.

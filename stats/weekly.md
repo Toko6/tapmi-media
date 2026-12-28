@@ -307,3 +307,31 @@ What to change (21 Dec–4 Jan):
 3. Carousel Tue 29 „3 postanowienia na 2027” tests real panel cards on the slides instead of text only.
 4. 0 follows → bio line naming the series proposed to Toko 21 Dec.
 5. Paid: no new update. #24 (47.9%, 4.3 s) doesn't beat #18 (48.4%, 5.9 s) → #18 stays creative A. Blocked on FB Page + payment method. Nothing spent.
+
+## Week 21–27 Dec 2026 (written Mon 28 Dec, Content Studio)
+
+Numbers (Metricool, as of 28 Dec ~08:50; lifetime per post):
+| Post | Type | Views | Reach | Likes | Com. | Saves | Shares | 3-s rate | Avg watch |
+|---|---|---|---|---|---|---|---|---|---|
+| **Reel #27 „Rachunek czekał 20 minut.” (21 Dec)** | Reel | 135 | 107 | 1 | 0 | 0 | 0 | **42.1%** | 4.2 s / 9.0 |
+| Reel #28 „Muzyka za głośna.” (22 Dec) | Reel | 126 | 101 | 1 | 0 | 0 | 0 | 32.7% | 3.9 s / 8.2 |
+| Reel #29 „Pierogi trochę zimne.” (23 Dec) | Reel | 136 | 109 | 2 | 0 | 0 | 0 | 34.9% | **5.0 s** / 9.0 |
+- 3 posts (Christmas week, 24–27 off on purpose). Account reach/day Mon–Sun: 107, ~100, 108, 2, 0, 0, 0. Followers 7 → 7. Stories recorded: 0.
+- Goals: posts/week 3 (holiday, planned) · Reels 35%+ past 3 s: 1 of 3 (#27; #29 34.9% borderline) · saves+shares 0 ❌ · owner conversations / demo requests: none known ❌.
+
+What worked:
+- Every sentence → search → count Reel now gets a non-follower test: 3 in a row at ~101–109 reach (before Dec most Reels stayed at 20–40). The format is stable.
+- #27 (complaint sentence + ONE search action + „3 kelnerów, 1 problem”) held best: 42.1%.
+- #29 (opposite insight: „Przepis jest dobry, zimny był jeden talerz”) got the 2nd-best avg watch ever (5.0 s) — a twist at the end keeps those who stay.
+
+What didn't:
+- #28 (3★ mixed sentence + two actions: chip tap, then search) 32.7% → keep ONE action.
+- Still 0 follows / saves / shares / comments after ~320 non-follower reach this week. The bio line proposal (21 Dec) is not live yet.
+- Empty days = 0 reach (24–27 Dec). Expected.
+
+What to change (28 Dec–10 Jan):
+1. Keep the arc strictly: one sentence (complaint or praise) readable in frame 1 → ONE search → „Pasujące: N” → one-line insight with a twist (process/place/schedule/menu, not the waiter). This week #30 okno, #31 sernik; Mon 4 #32 podszedł.
+2. Week 4–10 Jan (Wed 6 = Trzech Króli, skipped): Mon 4 Reel #32 · Tue 5 carousel „Jedna skarga to pech. Trzy — to wzór.” (recap of the series with real panel cards, save bait) · Thu 7 Reel #33 „Kawa była letnia.” (footage requested for Tue 29; Daily Growth Check builds it) · Fri 8 single „2★ też widzi przycisk Google.” (trust / no gating).
+3. Footage requested: raw/reel33 (Thu 7), reel34 („mała porcja” → burger, Mon 11), reel35 („nic wegańskiego” → menu gap, Wed 13).
+4. Follows: remind Toko once about the bio line naming the series.
+5. Paid: no new update — #27 (42.1%, 4.2 s) and #29 (34.9%, 5.0 s) don't beat #18 (48.4%, 5.9 s) → #18 stays creative A. Blocked on FB Page + payment method. Nothing spent.

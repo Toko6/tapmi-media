@@ -732,3 +732,10 @@
 - Reel #32 (Mon 4 Jan) switched to SCHEDULED (24 h window ended Sun 17:56 → new id 490377798). Updates still work; only publishing is blocked.
 - Stats flat: #27 135/107 42.1%, #28 126/101 32.7%, #29 136/109 34.9% avg 5.0 s. Followers 7. Stories 0. 0 saves/shares/comments.
 - Tue 5 carousel + Fri 8 single: sent 08:53 today → switch Tue 29 17:52.
+
+## 2026-12-29 (Tue, ~17:55, Daily Growth Check)
+- **Tue 29 carousel „3 postanowienia na 2027” also FAILED** (Metricool ERROR „You have reached your Metricool account limit.”) — 2nd failure in a row; publishing blocked, updates still work. Moved (same content) to **Sun 3 Jan 10:00** (new id 492462402) — resolutions still timely, Sun was a free slot. Wed 30 #31 left in place (if the limit is lifted/upgraded it publishes; if it fails, next run moves it to Wed 6 or Sat 9).
+- Tue 5 carousel + Fri 8 single: 24 h window ended 08:53, no objection → SCHEDULED (new ids 492462419, 492462433).
+- raw/reel33 delivered today → **built Reel #33 „Kawa była letnia.”** (Thu 7 Jan 10:00, 8.8 s; Łucja 2★ sentence in frame 1 → search „letni” → Pasujące: 3 → 3 staff, 3 days, all 8:05–8:40 → coffee machine / morning set-up, not a person). Same one-action arc as #32. Metricool DRAFT; sent to Toko with Story.
+- Stats flat: #29 136/109 34.9%, #28 126/101 32.7%. Account Mon 28: 1 view / 1 reach (no post published). Followers 7. Stories 0.
+- Queue Jan: Sat 2 #30 · Sun 3 carousel · Mon 4 #32 · Tue 5 carousel · Thu 7 #33 (draft) · Fri 8 single. Everything depends on the Metricool limit resetting on 1 Jan (or Toko upgrading).

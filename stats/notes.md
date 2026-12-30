@@ -739,3 +739,9 @@
 - raw/reel33 delivered today → **built Reel #33 „Kawa była letnia.”** (Thu 7 Jan 10:00, 8.8 s; Łucja 2★ sentence in frame 1 → search „letni” → Pasujące: 3 → 3 staff, 3 days, all 8:05–8:40 → coffee machine / morning set-up, not a person). Same one-action arc as #32. Metricool DRAFT; sent to Toko with Story.
 - Stats flat: #29 136/109 34.9%, #28 126/101 32.7%. Account Mon 28: 1 view / 1 reach (no post published). Followers 7. Stories 0.
 - Queue Jan: Sat 2 #30 · Sun 3 carousel · Mon 4 #32 · Tue 5 carousel · Thu 7 #33 (draft) · Fri 8 single. Everything depends on the Metricool limit resetting on 1 Jan (or Toko upgrading).
+
+## 2026-12-30 (Wed, ~17:55, Daily Growth Check)
+- **Wed 30 Reel #31 „Sernik jak u mamy!” also FAILED** (Metricool ERROR „You have reached your Metricool account limit.”) — 3rd failure in a row; Toko didn't post anything by hand (0 content on the account since Wed 23). Moved (same content) to **Wed 6 Jan 10:00** (new id 494506413): Metricool's Wed 10:00 score 6506 vs Sat 9 3409, so the holiday slot (Trzech Króli) beats the weekend; 24 h after Tue 5 and before Thu 7.
+- Reel #33 (Thu 7): 24 h window ended 17:57 with no objection → SCHEDULED.
+- Stats flat: #29 136/109 34.9% avg 5.0 s. Account Tue 29: 0 / 0. Followers 7. Stories 0. 0 saves/shares/comments.
+- Queue Jan (all 10:00): Sat 2 #30 · Sun 3 postanowienia carousel · Mon 4 #32 · Tue 5 wzór carousel · Wed 6 #31 · Thu 7 #33 · Fri 8 google single. 7 posts in 7 days — one a day while the page has been empty 7 days. Everything depends on the Metricool limit resetting 1 Jan; check Sat 2 run — if #30 fails again the limit isn't monthly and Toko must post by hand or upgrade.

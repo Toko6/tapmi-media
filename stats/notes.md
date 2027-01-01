@@ -751,3 +751,9 @@
 - Queue (all 10:00, all SCHEDULED, no drafts pending): Sat 2 #30 · Sun 3 postanowienia carousel · Mon 4 #32 · Tue 5 wzór carousel · Wed 6 #31 · Thu 7 #33 · Fri 8 google single. Queue lasts 8 days → no new build. Story images exist for all 7 (sent earlier).
 - Pulling #30 to Fri 1 not worth it: publishing still likely blocked until the limit resets, and 1 Jan is the weakest day of the year. Nothing moved, nothing sent to Toko.
 - Sat 2 run: key check — did #30 publish? If ERROR again, the limit isn't monthly → notify Toko (manual posting or upgrade) and stop shifting posts forward.
+
+## 2027-01-01 (Fri, ~17:55, Daily Growth Check)
+- New Year, no post (off on purpose). Nothing published since Wed 23. #27 136/108 42.6%, #28 126/101 32.7%, #29 136/109 34.9% avg 5.0 s — flat. Account Thu 31: 0 / 0. Followers 7 (0 gained/lost). Stories 0. 0 saves/shares/comments.
+- Queue unchanged (all 10:00, all SCHEDULED/PENDING, no drafts): Sat 2 #30 · Sun 3 postanowienia carousel · Mon 4 #32 · Tue 5 wzór carousel · Wed 6 #31 · Thu 7 #33 · Fri 8 google single. Lasts 8 days → no new build; Story images already sent for all 7.
+- Best time unchanged: 10:00 best every day (Sat 3409, Sun 2582, Mon 5528 … Fri 6734). Nothing moved, nothing sent to Toko.
+- Sat 2 run: KEY CHECK — did #30 publish at 10:00? If ERROR again, the Metricool limit isn't monthly → notify Toko (post by hand or upgrade = his decision) and stop shifting posts forward.
